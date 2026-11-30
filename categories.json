@@ -1,0 +1,9 @@
+{
+  "categories": [
+    {
+      "id": "dev",
+      "name": { "zh-CN": "开发", "en-US": "Development" },
+      "skills": ["code-review", "code-simplifier"]
+    }
+  ]
+}
