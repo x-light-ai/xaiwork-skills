@@ -1,6 +1,6 @@
 ---
 name: code-review
-description: Review a GitHub pull request for actionable bugs, regressions, and violations of repository rules. Use when asked to review or re-review a PR; report findings locally unless asked to post them on GitHub.
+description: 审查 Pull Request，找出可落地修复的缺陷、回归问题和违反仓库规则之处。在被要求审查或重新审查 PR 时使用；除非要求发布到 GitHub，否则仅在本地汇报发现。
 ---
 
 # Pull Request Review

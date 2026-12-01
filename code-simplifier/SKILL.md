@@ -1,6 +1,6 @@
 ---
 name: code-simplifier
-description: Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. Focuses on recently modified code unless instructed otherwise.
+description: 在保持全部功能不变的前提下，简化并打磨代码，提升清晰度、一致性和可维护性。除非另有指示，默认只关注最近修改的代码。
 model: opus
 ---
 
